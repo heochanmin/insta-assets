@@ -1,0 +1,7 @@
+# 이미지(png/jpg)와 README만 공개 저장소에 올린다
+*
+!*/
+!*.png
+!*.jpg
+!README.md
+!.gitignore
